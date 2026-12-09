@@ -11,6 +11,7 @@ Priority is primarily on RPG Maker MV/MZ. (if you have errors with XP, VX, Vx Ac
 - Update Pixi 5 libraries for RPG Maker MV games to enhance performance.
 - Launch a game using the command line.
 - Display the NW.js, Node.js, and Chromium versions of your game.
+- Load js plugins through menu ( press f10 to show the panel)
 - Can be used as compatibility tool in steam for Windows games.
 - Native support for four architectures: x86-64, i386, armhf, and arm64.
 
