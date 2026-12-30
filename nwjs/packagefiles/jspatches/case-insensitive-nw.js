@@ -227,6 +227,10 @@
     const interceptWebRequests = () => {
         chrome.webRequest.onBeforeRequest.addListener(details => {
             const url = new URL(details.url);
+            if (/%2f/i.test(url.pathname)) {
+                url.pathname = url.pathname.replace(/%2f/ig, "/");
+                return {redirectUrl: url.href};
+            }
             const relPath = decodeURIComponent(url.pathname.substring(1));
             const foundPath = lookupPathCISync(relPath);
             if (foundPath !== null)
